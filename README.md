@@ -45,7 +45,28 @@ Program baslatildiginda ana menu acilir ve kullanici ilgili module gecis yapar:
 5. **Hizli Tam Demo:** Tum modullerin ornek verilerle sirayla calistirilmasi *(istege bagli)*
 0. **Cikis:** `new` ile ayrilan dinamik bellegin `delete` ile temizlenmesi ve cikis
 
-## Ornek Kullanim ve Bilinen Sinirliliklar
+## Ornek Kullanim ve Ekran Goruntuleri
 
-- Program baslangicta test amacli ornek kitap, duyuru, ogrenci ve 6 birimli kampus verisi yukler.
-- *(Gelistirme ilerledikce ornek kullanim ekran goruntuleri ve bilinen sinirliliklar bu bolume eklenecektir.)*
+- Program baslangicta test amacli ornek 5 kitap, 3 duyuru, 3 bekleyen ogrenci ve 6 birimli kampus verisi yukler.
+- Tum test senaryolari icin [TEST_SENARYOLARI.md](TEST_SENARYOLARI.md) dosyasina, ekip gorev dagilimi icin [GOREV_DAGILIMI.md](GOREV_DAGILIMI.md) dosyasina bakabilirsiniz.
+
+### Ana Menu
+![Ana Menu](ekran_goruntuleri/01_ana_menu.png)
+
+### Modul 1 - Bagli Listeler ve Dosya Islemleri
+![Modul 1](ekran_goruntuleri/02_modul1.png)
+
+### Modul 2 - Yigin (Stack) ve Kuyruk (Queue)
+![Modul 2](ekran_goruntuleri/03_modul2.png)
+
+### Modul 3 - Siralama ve Arama Algoritmalari
+![Modul 3](ekran_goruntuleri/04_modul3.png)
+
+### Modul 4 - Graf ve Kampus Rota Analizi
+![Modul 4](ekran_goruntuleri/05_modul4.png)
+
+## Bilinen Sinirliliklar
+
+- Kod ve konsol ciktilari derleme/tasinabilirlik kurallari geregi yalnizca ASCII karakterler kullanir.
+- Dosya kayit formati `|` ayiracina dayali oldugundan kitap veya yazar adinda `|` karakteri kullanilmamalidir.
+- Kampus grafi referans modeldeki 6 birim (`Merkez Kutuphane`, `MYO Bilgisayar Lab`, `Muhendislik Binasi`, `Ogrenci Isleri`, `Yemekhane ve Sosyal Alan`, `Konferans Salonu`) uzerinden tanimlidir.
